@@ -1,0 +1,7 @@
+<Document>
+  <CdtTrfTxInf>
+    <EndToEndId>TXN001</EndToEndId>
+    <UETR>111-AAA</UETR>
+    <InstdAmt>2000</InstdAmt>
+  </CdtTrfTxInf>
+</Document>
